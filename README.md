@@ -66,6 +66,9 @@ The project reflects my interest in building reusable developer tools and explor
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-000000?style=flat-square&logo=assembly&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-000000?style=flat-square&logo=bash&logoColor=white)
+![Typescript](https://img.shields.io/badge/Typescript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 
 **Embedded & Hardware**
 
@@ -81,6 +84,21 @@ The project reflects my interest in building reusable developer tools and explor
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**AI/ML**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-4C7899?style=flat-square&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit-learn-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
+
+**Devops**
+
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+
+**Backend as a Service(BaaS)**
+
+![Firebase](https://img.shields.io/badge/Firebase-4285F4?style=flat-square&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-4285F4?style=flat-square&logo=supabase&logoColor=white)
 
 ---
 
@@ -101,4 +119,5 @@ I'm always interested in connecting with people working on embedded systems, pro
 **If you're building something interesting in these spaces, let's talk!**
 
 [![GitHub](https://img.shields.io/badge/GitHub-VicStew-181717?style=flat-square&logo=github)](https://github.com/VicStew)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white)](https://victorportfoliowebsite.web.app/)
 
